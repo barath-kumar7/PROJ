@@ -4,10 +4,14 @@ const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
 require('dotenv').config();
 
+const connectDB = require('./config/database');
 const authRoutes = require('./routes/auth');
 const registrationRoutes = require('./routes/registration');
 const biometricRoutes = require('./routes/biometric');
 const userRoutes = require('./routes/users');
+
+// Connect to Database
+connectDB();
 
 const app = express();
 const PORT = process.env.PORT || 5000;
