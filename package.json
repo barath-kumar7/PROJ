@@ -1,0 +1,27 @@
+{
+  "name": "faceless-registration-system",
+  "version": "1.0.0",
+  "description": "Secure and Transparent Faceless Registration System with biometric authentication",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm start",
+    "server:start": "cd server && npm start",
+    "build": "cd client && npm run build",
+    "start": "npm run server:start",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "biometric",
+    "registration",
+    "authentication",
+    "blockchain",
+    "security"
+  ],
+  "author": "Faceless Registration Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
